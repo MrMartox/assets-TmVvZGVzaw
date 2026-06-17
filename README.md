@@ -1,2 +1,2 @@
-# assets-TmVvZGVzaw
-Neodesk Releases
+# assets-TmVvZGVzaw==
+Releases for internal updater
